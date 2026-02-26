@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulario Profesional</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <h1>Contacto Profesional</h1>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h2>Solicita información</h2>
+        <p>Te responderemos lo antes posible.</p>
+    </div>
+</section>
+
+<section class="contacto">
+    <div class="container">
+
+        <form id="contactForm">
+
+            <div class="input-group">
+                <input type="text" id="nombre" placeholder="Nombre" required>
+                <input type="email" id="email" placeholder="Correo" required>
+            </div>
+
+            <input type="tel" id="telefono" placeholder="Teléfono" required>
+
+            <textarea id="mensaje" placeholder="Escribe tu mensaje" required></textarea>
+
+            <button type="submit">Enviar mensaje</button>
+
+            <p id="formMsg"></p>
+
+        </form>
+
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2026 Tu Empresa</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
