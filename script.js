@@ -39,7 +39,7 @@ document.getElementById("contactForm").addEventListener("submit", function(e){
         mensaje: mensaje
     };
 
-    fetch("https://script.google.com/macros/s/AKfycbzoKpUtg15BRKXeoIQHXFREOfzEZG9lVa2PdGzaU0Dv6jcTnvquh7xErYcQUTh2DqvBRw/exec", {
+    fetch("https://script.google.com/macros/s/AKfycbyNQdIAQfLRgaZ2q_2_Bc_3IRhQHebJWVxznNvQYeowPzX2swmvS1Q2Yfj2854MDUrazQ/exec", {
         method: "POST",
         headers: {
             "Content-Type": "application/json"
@@ -57,5 +57,6 @@ document.getElementById("contactForm").addEventListener("submit", function(e){
         formMsg.style.color = "red";
         console.log(error);
     });
+
 
 });
